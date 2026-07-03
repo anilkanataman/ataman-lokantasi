@@ -1,3 +1,13 @@
 .vercel
 .DS_Store
 **/.DS_Store
+
+# Agent & tooling dirs
+.claude/
+.agent/
+.agents/
+.playwright-mcp/
+
+# Local screenshots
+home-full.png
+home-hero.png
